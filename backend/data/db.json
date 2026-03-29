@@ -1,0 +1,144 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "demo",
+      "password_hash": "$2b$10$nZ90cae9zUTJ68Q6ysKJI.TM6d4S52Lo4/JfubQ8Fc6UcIH7xQxD6",
+      "first_name": "Demo",
+      "last_name": "User",
+      "dob": "1998-01-01",
+      "gender": "other",
+      "email": "demo@example.com",
+      "phone": "+977-9800000000",
+      "city": "Kathmandu",
+      "country": "Nepal",
+      "profile_photo": "",
+      "joined_at": "2026-01-01"
+    },
+    {
+      "id": 2,
+      "username": "newuser",
+      "password_hash": "$2b$10$fxihdhgUHuXJoYajXqXKHeKSLqZgSwYcuuFZ9bq0Uau3xtrOHOvPC",
+      "first_name": "newuser",
+      "last_name": "",
+      "dob": "",
+      "gender": "other",
+      "email": "newuser@example.com",
+      "phone": "",
+      "city": "",
+      "country": "",
+      "profile_photo": "",
+      "joined_at": "2026-03-29"
+    },
+    {
+      "id": 3,
+      "username": "user1774791599",
+      "password_hash": "$2b$10$1umUJ4/7ht8v5XnSGWDfU.PG9yws17N3k4QedI8Toy4PuyPkqAz86",
+      "first_name": "user1774791599",
+      "last_name": "",
+      "dob": "",
+      "gender": "other",
+      "email": "user1774791599@example.com",
+      "phone": "",
+      "city": "",
+      "country": "",
+      "profile_photo": "",
+      "joined_at": "2026-03-29"
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Pokhara",
+      "country": "Nepal",
+      "description": "Lakeside city with Himalayan views"
+    },
+    {
+      "id": 2,
+      "name": "Mustang",
+      "country": "Nepal",
+      "description": "High-altitude desert and ancient culture"
+    },
+    {
+      "id": 3,
+      "name": "Chitwan",
+      "country": "Nepal",
+      "description": "Wildlife safaris and jungle adventures"
+    },
+    {
+      "id": 4,
+      "name": "Bhaktapur",
+      "country": "Nepal",
+      "description": "Added from trip planner"
+    }
+  ],
+  "trips": [
+    {
+      "id": 1,
+      "title": "Weekend in Pokhara",
+      "name": "Weekend in Pokhara",
+      "destination": {
+        "name": "Pokhara",
+        "country": "Nepal"
+      },
+      "start_date": "2026-04-05",
+      "end_date": "2026-04-07",
+      "description": "Relaxing lakeside getaway",
+      "is_public": true,
+      "itinerary": [
+        {
+          "id": 1,
+          "day": 1,
+          "activity": "Phewa Lake boating and Lakeside walk"
+        },
+        {
+          "id": 2,
+          "day": 2,
+          "activity": "Sunrise at Sarangkot and cafe hopping"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Test Trip",
+      "name": "Test Trip",
+      "destination": {
+        "name": "Bhaktapur",
+        "country": "Nepal"
+      },
+      "start_date": "2026-04-10",
+      "end_date": "2026-04-12",
+      "description": "City heritage walk",
+      "is_public": true,
+      "itinerary": [
+        {
+          "id": 1,
+          "day": 1,
+          "activity": "Arrival and local exploration"
+        },
+        {
+          "id": 2,
+          "day": 2,
+          "activity": "Top attractions and food tour"
+        }
+      ]
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1,
+      "title": "Accommodation",
+      "amount": 75
+    },
+    {
+      "id": 2,
+      "title": "Transport",
+      "amount": 40
+    },
+    {
+      "id": 3,
+      "title": "Food",
+      "amount": 35
+    }
+  ]
+}
